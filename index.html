@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fanconnect</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Helvetica Neue', sans-serif;
+      background-color: #0d0d0d;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header, section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .hero {
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #ccc;
+    }
+
+    .cta-button {
+      margin-top: 30px;
+      padding: 15px 30px;
+      background: #ff0050;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .cta-button:hover {
+      background: #e60047;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: space-between;
+      margin-top: 40px;
+    }
+
+    .feature {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      flex: 1 1 calc(33% - 30px);
+      min-width: 250px;
+    }
+
+    .feature h3 {
+      margin-top: 0;
+      color: #ff0050;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: #111;
+      color: #777;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .features {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .feature {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img src="https://via.placeholder.com/120x40?text=Fanconnect" alt="Fanconnect logo" />
+    <h1>Fanconnect</h1>
+    <p>Réinvente la connexion entre fans et créateurs</p>
+    <button class="cta-button">Rejoins l’aventure</button>
+  </header>
+
+  <section>
+    <h2>Pourquoi Fanconnect ?</h2>
+    <p>Fanconnect permet aux artistes, clubs et créateurs de construire une relation directe avec leur communauté via des outils immersifs et personnalisés.</p>
+  </section>
+
+  <section>
+    <h2>Fonctionnalités clés</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>Expériences exclusives</h3>
+        <p>Offrez du contenu VIP, des lives privés, ou des accès en coulisses à vos fans les plus engagés.</p>
+      </div>
+      <div class="feature">
+        <h3>Engagement gamifié</h3>
+        <p>Système de points, classements et récompenses pour dynamiser votre communauté.</p>
+      </div>
+      <div class="feature">
+        <h3>Analytics & CRM</h3>
+        <p>Comprenez vos fans grâce à une interface simple et puissante pour mieux interagir avec eux.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="text-align: center;">
+    <h2>Prêt à connecter tes fans autrement ?</h2>
+    <button class="cta-button">Demander une démo</button>
+  </section>
+
+  <footer>
+    © 2025 Fanconnect — Tous droits réservés
+  </footer>
+</body>
+</html>
